@@ -1,6 +1,6 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import DrawerNavigator from './DrawerNavigator';
-import NewsDetailScreen from '../screens/NewsDetailScreen';
+import ListingDetailScreen from '../screens/ListingDetailScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -14,7 +14,7 @@ function StackNavigator() {
       />
       <Stack.Screen 
         name="NewsDetail" 
-        component={NewsDetailScreen}
+        component={ListingDetailScreen}
         options={{ title: 'News Details' }}
       />
     </Stack.Navigator>

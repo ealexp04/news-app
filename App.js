@@ -3,6 +3,8 @@ import StackNavigator from './src/navigation/StackNavigator';
 import { useFonts } from 'expo-font';
 import { View, ActivityIndicator } from 'react-native';
 
+import BookmarksContextProvider from './src/store/context/bookmarks-context';
+
 export default function App() {
   const [fontsLoaded] = useFonts({
     'Poppins-Regular': require('./assets/fonts/Poppins-Regular.ttf'),
@@ -18,8 +20,10 @@ export default function App() {
   }
 
   return (
-    <NavigationContainer>
-      <StackNavigator />
-    </NavigationContainer>
+    <BookmarksContextProvider>
+      <NavigationContainer>
+        <StackNavigator />
+      </NavigationContainer>
+    </BookmarksContextProvider>
   );
 }
